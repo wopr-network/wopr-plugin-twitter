@@ -16,7 +16,7 @@
     "check": "biome check --config-path=. src/ && tsc --noEmit",
     "test": "vitest run"
   },
-  "keywords": ["wopr", "plugin", "twitter", "x", "bot", "ai"],
+  "keywords": ["wopr", "wopr-plugin", "plugin", "twitter", "x", "bot", "ai"],
   "author": "WOPR",
   "license": "MIT",
   "dependencies": {
